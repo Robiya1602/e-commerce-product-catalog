@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Catalog</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+
+  <h1>Product Catalog</h1>
+
+  <a href="./cart.html" class="cart-link">
+    Cart
+    <span id="cart-count">0</span>
+  </a>
+
+</header>
+
+<main class="container">
+
+  <div id="loading" class="loading">
+    Loading...
+  </div>
+
+  <div id="error" class="error"></div>
+
+  <div id="products" class="products"></div>
+
+</main>
+
+<script src="storage.js"></script>
+<script src="api.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
